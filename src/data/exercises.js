@@ -1,86 +1,86 @@
 export const EXERCISES = [
   {
     id: 'chair-squats',
-    title: 'Chair Squats',
-    short: 'Sit back to a chair, stand up controlled.',
+    title: 'סקוואט לכיסא',
+    short: 'התיישבות קלה על כיסא ועמידה בשליטה.',
     how: [
-      'Stand in front of a chair with feet hip-width.',
-      'Push hips back and lower until you touch the chair lightly.',
-      'Drive through heels to stand up.'
+      'עמוד מול כיסא ברוחב ירך.',
+      'דחוף את הירכיים אחורה ותרד עד לגעת בכיסא בעדינות.',
+      'דחוף בעקבים כדי לקום.'
     ],
-    mistakes: ['Knees caving in', 'Leaning too far forward'],
-    easier: 'Use a higher chair or reduce range of motion.',
-    harder: 'Use single-leg progression or slow tempo.',
-    safety: 'Go slow. Stop if knee pain worsens.'
+    mistakes: ['ברכיים כלפי פנים', 'הטיית גוף קדימה'],
+    easier: 'השתמש בכיסא גבוה יותר או צמצם טווח תנועה.',
+    harder: 'התקדם לסקווט רגל אחת או האט את הקצב.',
+    safety: 'בצע לאט. אם הכאב בברך מחמיר — עצור.'
   },
   {
     id: 'wall-pushups',
-    title: 'Wall Push-ups',
-    short: 'Inclined push-up against a wall.',
-    how: ['Place hands on wall at chest height.', 'Step feet back and lower chest to the wall.', 'Push back to start.'],
-    mistakes: ['Dropping hips', 'Flaring elbows'],
-    easier: 'Stand closer to wall.',
-    harder: 'Use lower surface (counter/bench).',
-    safety: 'Keep neck neutral.'
+    title: 'שכיבות סמיכה על הקיר',
+    short: 'שכיבות סמיכה בזווית על הקיר.',
+    how: ['מקם ידיים על הקיר בגובה החזה.', 'הצע צעד אחורה והטה את החזה לקיר.', 'דחוף חזרה להתחלה.'],
+    mistakes: ['ירידה של האגן', 'מרפקים פתוחים מדי'],
+    easier: 'עבור לקרבה גדולה יותר לקיר.',
+    harder: 'השתמש במשטח נמוך יותר (שיש/ספסל).',
+    safety: 'שמור על צוואר ניטרלי.'
   },
   {
     id: 'glute-bridge',
-    title: 'Glute Bridge',
-    short: 'Lift hips to engage glutes and hamstrings.',
-    how: ['Lie on back with knees bent.', 'Drive hips up until body forms a straight line.', 'Lower with control.'],
-    mistakes: ['Overextending lower back'],
-    easier: 'Perform smaller range of motion.',
-    harder: 'Single-leg bridge or add pause at top.',
-    safety: 'Avoid jerky movement.'
+    title: 'גשר לישבן',
+    short: 'הרמת ירכיים לחיזוק העכוז והשריר האחורי.',
+    how: ['שכב על הגב ברכיים כפופות.', 'הרם את הירכיים עד שהגוף בקו ישר.', 'שחרר בשליטה.'],
+    mistakes: ['יון גב תחתון מוגזם'],
+    easier: 'בצע טווח תנועה קטן יותר.',
+    harder: 'גשר ברגל אחת או עצור בפסגה.',
+    safety: 'הימנע מתנועות פתאומיות.'
   },
   {
     id: 'plank',
-    title: 'Plank',
-    short: 'Core hold on elbows or hands.',
-    how: ['Set elbows under shoulders.', 'Keep body straight from head to heels.', 'Breathe steadily.'],
-    mistakes: ['Hips sagging', 'Holding breath'],
-    easier: 'Hold on knees or elevate hands.',
-    harder: 'Increase hold time or add taps.',
-    safety: 'Stop if sharp pain occurs.'
+    title: 'פלאנק',
+    short: 'החזקה לשרירי הליבה על מרפקים או ידיים.',
+    how: ['מקם מרפקים מתחת לכתפיים.', 'שמור על הגוף ישר מהראש עקב.', 'נשום בקצב רגוע.'],
+    mistakes: ['שקיעת האגן', 'החזקת נשימה'],
+    easier: 'החזק על הברכיים או הגביה ידיים.',
+    harder: 'הארך זמן החזקה או הוסף טפיחות.',
+    safety: 'הפסק אם מופיע כאב חד.'
   },
   {
     id: 'step-ups',
-    title: 'Step-ups',
-    short: 'Step onto a chair/step driving through the heel.',
-    how: ['Place one foot on step.', 'Drive through heel to stand on step.', 'Step down with control.'],
-    mistakes: ['Pushing with trailing leg'],
-    easier: 'Use a lower step.',
-    harder: 'Add knee drive or hold weight.',
-    safety: 'Ensure step is stable.'
+    title: 'עליות על מדרגה',
+    short: 'עלייה על כיסא/מדרגה ודחיפה בעקב.',
+    how: ['מקם רגל על המדרגה.', 'דחוף בעקב כדי לעלות על המדרגה.', 'רד בשליטה.'],
+    mistakes: ['דחיפה עם הרגל האחורית'],
+    easier: 'השתמש במדרגה נמוכה יותר.',
+    harder: 'הוסף דחיפת ברך או משקל.',
+    safety: 'וודא שהמדרגה יציבה.'
   },
   {
     id: 'band-rows',
-    title: 'Resistance Band Rows',
-    short: 'Pull band to squeeze shoulder blades.',
-    how: ['Anchor band in front of you.', 'Hinge slightly and pull elbows back.', 'Squeeze shoulder blades together.'],
-    mistakes: ['Shrugging shoulders'],
-    easier: 'Use lighter band.',
-    harder: 'Use stronger band or slower tempo.',
-    safety: 'Keep core braced.'
+    title: 'חתירות עם גומי',
+    short: 'משוך את הגומי כדי לכווץ להב הכתפיים.',
+    how: ['עגן את הגומי מולך.', 'הטה קלות ומשוך מרפקים לאחור.', 'כווץ להב הכתפיים.'],
+    mistakes: ['הרמת כתפיים'],
+    easier: 'השתמש בגומיין קל יותר.',
+    harder: 'השתמש בגומי חזק יותר או האט את הקצב.',
+    safety: 'שמור על בטן תפוסה.'
   },
   {
     id: 'assisted-squats',
-    title: 'Assisted Squats',
-    short: 'Squat using a support for balance.',
-    how: ['Hold a stable object for support.', 'Sit back and down keeping chest up.', 'Stand with control.'],
-    mistakes: ['Knees forward too much'],
-    easier: 'Reduce depth.',
-    harder: 'Drop support gradually.',
-    safety: 'Use a sturdy support.'
+    title: 'סקוואט בעזרת אחיזה',
+    short: 'סקוואט תוך שימוש בתמיכה לאיזון.',
+    how: ['החזק חפץ יציב לתמיכה.', 'שב אחורה ושמור על חזה למעלה.', 'קם בשליטה.'],
+    mistakes: ['ברכיים לפנים יותר מדי'],
+    easier: 'הקטן עומק.',
+    harder: 'הפחת תמיכה בהדרגה.',
+    safety: 'השתמש בתמיכה יציבה.'
   },
   {
     id: 'side-plank',
-    title: 'Side Plank',
-    short: 'Side body hold to strengthen obliques.',
-    how: ['Lie on your side and prop on elbow.', 'Lift hips keeping body straight.', 'Hold and breathe.'],
-    mistakes: ['Hips lower than shoulders'],
-    easier: 'Drop bottom knee.',
-    harder: 'Raise top leg or extend hold.',
-    safety: 'Keep neck neutral.'
+    title: 'פלאנק צדדי',
+    short: 'החזקה צדית לחיזוק האלכסונים.',
+    how: ['שכב על צדך ותמוך במרפק.', 'הרם את הירכיים ושמור על קו ישר.', 'החזק ונשום.'],
+    mistakes: ['אגן נמוך מהכתפיים'],
+    easier: 'הורד את הברך התחתונה.',
+    harder: 'הגב את הרגל העליונה או הארך החזקה.',
+    safety: 'שמור על צוואר ניטרלי.'
   }
 ]

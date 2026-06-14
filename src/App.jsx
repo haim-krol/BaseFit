@@ -5,6 +5,8 @@ import WorkoutA from "./pages/WorkoutA";
 import WorkoutB from "./pages/WorkoutB";
 import Exercise from "./pages/Exercise";
 import Progress from "./pages/Progress";
+import MinEffort from "./pages/MinEffort";
+import Settings from "./components/Settings";
 
 export default function App() {
   return (
@@ -12,11 +14,14 @@ export default function App() {
       <header className="p-4 shadow-sm bg-white sticky top-0 z-10">
         <div className="max-w-xl mx-auto flex items-center justify-between">
           <Link to="/" className="font-bold text-lg">
-            Beginner Home Fit
+            תוכנית ביתית — מתחילים
           </Link>
           <nav className="flex gap-2">
             <Link to="/progress" className="text-sm text-gray-600">
-              Progress
+              התקדמות
+            </Link>
+            <Link to="/settings" className="text-sm text-gray-600">
+              הגדרות
             </Link>
           </nav>
         </div>
@@ -29,6 +34,8 @@ export default function App() {
           <Route path="/workout/b" element={<WorkoutB />} />
           <Route path="/exercise/:id" element={<Exercise />} />
           <Route path="/progress" element={<Progress />} />
+          <Route path="/min" element={<MinEffort />} />
+          <Route path="/settings" element={<Settings />} />
         </Routes>
       </main>
     </div>

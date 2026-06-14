@@ -14,9 +14,9 @@ export default function WorkoutA() {
       <div className="card">
         <div className="flex items-center justify-between">
           <div>
-            <div className="text-sm text-gray-500">Workout A</div>
+            <div className="text-sm text-gray-500">אימון A</div>
             <div className="text-xl font-bold">
-              {settings.sets} sets • {settings.reps}
+              {settings.sets} סטים • {settings.reps}
             </div>
           </div>
         </div>

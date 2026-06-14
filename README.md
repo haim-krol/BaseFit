@@ -2,6 +2,8 @@
 
 Minimal mobile-first React app for a 12-week beginner home strength plan.
 
+השפה בממשק: עברית (UI מותאם לימין).
+
 Features:
 
 - 12-week progressive plan

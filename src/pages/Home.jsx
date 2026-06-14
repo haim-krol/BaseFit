@@ -63,29 +63,29 @@ export default function Home() {
       <div className="card">
         <div className="flex items-center justify-between">
           <div>
-            <div className="text-sm text-gray-500">Day</div>
+            <div className="text-sm text-gray-500">יום</div>
             <div className="text-2xl font-bold">
-              {today} • Week {week}
+              {today} • שבוע {week}
             </div>
             <div className="text-sm text-gray-600 mt-1">
-              {type} • {settings.sets} sets • {settings.reps} reps
+              {type} • {settings.sets} סטים • {settings.reps} חזרות
             </div>
           </div>
           <div className="text-right">
-            <div className="text-sm text-gray-500">Streak</div>
+            <div className="text-sm text-gray-500">רצף</div>
             <div className="text-xl font-semibold">{state.streak || 0}🔥</div>
           </div>
         </div>
 
         <div className="mt-4 space-y-2">
           <div className="flex items-center justify-between">
-            <div className="text-sm">This week</div>
+            <div className="text-sm">השבוע</div>
             <div className="text-sm font-medium">{Math.round(weeklyDone)}%</div>
           </div>
           <ProgressBar value={Math.min(100, Math.round(weeklyDone || 0))} />
 
           <div className="flex items-center justify-between mt-2">
-            <div className="text-sm">Overall</div>
+            <div className="text-sm">סך הכל</div>
             <div className="text-sm font-medium">
               {Math.round(overallDone)}%
             </div>
@@ -99,7 +99,7 @@ export default function Home() {
               to={today % 2 ? "/workout/a" : "/workout/b"}
               className="btn flex-1"
             >
-              Start Workout
+              התחל אימון
             </Link>
           )}
           {type === "Walk" && (
@@ -107,14 +107,17 @@ export default function Home() {
               onClick={logWalk}
               className={`btn flex-1 ${walkDone ? "opacity-60" : "bg-accent"}`}
             >
-              {walkDone ? "Walk Done" : "Log Walk"}
+              {walkDone ? "ההליכה רשומה" : "סמן הליכה"}
             </button>
           )}
           <button
-            onClick={markCompleted}
+            onClick={() => {
+              markCompleted();
+              alert("כל הכבוד! המשכת יום נוסף בתכנית 💪");
+            }}
             className={`btn flex-1 ${doneToday ? "opacity-60 bg-green-300" : "bg-primary"}`}
           >
-            {doneToday ? "Completed" : "Mark Completed"}
+            {doneToday ? "הושלם" : "סמן כהושלם"}
           </button>
         </div>
 
@@ -135,19 +138,19 @@ export default function Home() {
       </div>
 
       <div className="card">
-        <div className="text-sm text-gray-500">Quick Actions</div>
+        <div className="text-sm text-gray-500">פעולות מהירות</div>
         <div className="mt-2 flex gap-2">
           <Link
             to="/progress"
             className="btn flex-1 bg-white text-primary border"
           >
-            View Progress
+            תצוגת התקדמות
           </Link>
           <Link
             to="/workout/a"
             className="btn flex-1 bg-white text-primary border"
           >
-            Workouts
+            אימונים
           </Link>
         </div>
       </div>

@@ -16,7 +16,7 @@ export default function Exercise() {
 
         <hr className="my-3" />
         <div>
-          <div className="font-semibold">How to do it</div>
+          <div className="font-semibold">איך לבצע</div>
           <ol className="list-decimal pl-5 mt-2 text-sm text-gray-700">
             {ex.how.map((s, i) => (
               <li key={i} className="py-1">
@@ -27,7 +27,7 @@ export default function Exercise() {
         </div>
 
         <div className="mt-3">
-          <div className="font-semibold">Common mistakes</div>
+          <div className="font-semibold">טעויות נפוצות</div>
           <ul className="list-disc pl-5 mt-2 text-sm text-gray-700">
             {ex.mistakes.map((m, i) => (
               <li key={i} className="py-1">
@@ -39,23 +39,23 @@ export default function Exercise() {
 
         <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
           <div>
-            <div className="font-semibold">Make it easier</div>
+            <div className="font-semibold">להקל</div>
             <div className="text-sm text-gray-700">{ex.easier}</div>
           </div>
           <div>
-            <div className="font-semibold">Make it harder</div>
+            <div className="font-semibold">להקשׁה</div>
             <div className="text-sm text-gray-700">{ex.harder}</div>
           </div>
         </div>
 
         <div className="mt-3">
-          <div className="font-semibold">Safety</div>
+          <div className="font-semibold">בטיחות</div>
           <div className="text-sm text-gray-700">{ex.safety}</div>
         </div>
 
         {id.includes("plank") && (
           <div className="mt-4">
-            <div className="font-semibold">Timer</div>
+            <div className="font-semibold">טיימר</div>
             <div className="mt-2">
               <Timer seconds={30} />
             </div>
