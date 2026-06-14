@@ -1,0 +1,11 @@
+# Render service definition for automatic deploy
+services:
+  - type: web
+    name: basefit-web
+    env: static
+    plan: free
+    buildCommand: "npm install && npm run build"
+    startCommand: "npm start"
+    envVars:
+      - key: NODE_ENV
+        value: production

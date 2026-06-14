@@ -7,6 +7,7 @@ import Exercise from "./pages/Exercise";
 import Progress from "./pages/Progress";
 import MinEffort from "./pages/MinEffort";
 import Settings from "./components/Settings";
+import Onboarding from "./components/Onboarding";
 
 export default function App() {
   return (
@@ -28,6 +29,7 @@ export default function App() {
       </header>
 
       <main className="max-w-xl mx-auto p-4">
+        <Onboarding />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/workout/a" element={<WorkoutA />} />

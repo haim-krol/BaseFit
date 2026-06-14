@@ -2,7 +2,21 @@
 
 Minimal mobile-first React app for a 12-week beginner home strength plan.
 
-השפה בממשק: עברית (UI מותאם לימין).
+השפה בממשק: עברית (UI מותאם לימין — RTL).
+
+הפעלה מקומית (Windows / PowerShell):
+
+```powershell
+npm install
+npm run dev
+```
+
+במידה ותרצו לבנות ולפרוס על Render:
+
+```powershell
+npm run build
+npm start
+```
 
 Features:
 

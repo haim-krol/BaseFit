@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { load, update } from "../utils/storage";
 import { dayToWeek, todayTypeForDay, weekSettings } from "../utils/progression";
+import CompleteModal from "../components/CompleteModal";
 
 function ProgressBar({ value }) {
   return (
@@ -40,6 +41,7 @@ export default function Home() {
     const streak = (s.streak || 0) + 1;
     update({ completed: Array.from(completed), streak });
     setState(load());
+    setShowComplete(true)
   }
 
   function logWalk() {
@@ -57,6 +59,7 @@ export default function Home() {
       7) *
     100;
   const overallDone = ((state.completed || []).length / 84) * 100;
+  const [showComplete, setShowComplete] = useState(false)
 
   return (
     <div className="space-y-4">
@@ -113,7 +116,6 @@ export default function Home() {
           <button
             onClick={() => {
               markCompleted();
-              alert("כל הכבוד! המשכת יום נוסף בתכנית 💪");
             }}
             className={`btn flex-1 ${doneToday ? "opacity-60 bg-green-300" : "bg-primary"}`}
           >
@@ -155,5 +157,6 @@ export default function Home() {
         </div>
       </div>
     </div>
+    <CompleteModal open={showComplete} onClose={() => setShowComplete(false)} />
   );
 }
