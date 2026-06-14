@@ -62,6 +62,7 @@ export default function Home() {
   const [showComplete, setShowComplete] = useState(false)
 
   return (
+    <>
     <div className="space-y-4">
       <div className="card">
         <div className="flex items-center justify-between">
@@ -124,18 +125,8 @@ export default function Home() {
         </div>
 
         <div className="mt-3 flex items-center justify-between">
-          <button
-            onClick={() => changeDay(-1)}
-            className="text-sm text-gray-600"
-          >
-            Prev
-          </button>
-          <button
-            onClick={() => changeDay(1)}
-            className="text-sm text-gray-600"
-          >
-            Next
-          </button>
+          <button onClick={() => changeDay(-1)} className="text-sm text-gray-600">הקודם</button>
+          <button onClick={() => changeDay(1)} className="text-sm text-gray-600">הבא</button>
         </div>
       </div>
 
@@ -156,7 +147,8 @@ export default function Home() {
           </Link>
         </div>
       </div>
-    </div>
-    <CompleteModal open={showComplete} onClose={() => setShowComplete(false)} />
+      </div>
+      <CompleteModal open={showComplete} onClose={() => setShowComplete(false)} />
+    </>
   );
 }
